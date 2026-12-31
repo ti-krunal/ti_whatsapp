@@ -1,0 +1,13 @@
+{
+	"private": true,
+	"type": "module",
+	"name": "ti_whatsapp",
+	"description": "WhatsApp Web style inbox for Frappe, built on frappe_whatsapp.",
+	"author": "Toshal Infotech",
+	"license": "MIT",
+	"scripts": {
+		"postinstall": "cd frontend && yarn install --check-files",
+		"dev": "cd frontend && yarn dev",
+		"build": "cd frontend && yarn build"
+	}
+}

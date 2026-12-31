@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.py~
+
+# Distribution / packaging
+dist/
+*.egg-info/
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# Dependency directories
+node_modules/
+
+# Frontend build output (built by `bench build --app ti_whatsapp`)
+ti_whatsapp/public/frontend/
+ti_whatsapp/www/ti_whatsapp.html
+
+# IDEs and editors
+.vscode/
+.idea/
+*.DS_Store
+*.swp
+*debug.log
