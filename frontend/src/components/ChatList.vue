@@ -23,6 +23,7 @@
       >
         <Icon name="newChat" />
       </button>
+      <AppSwitcher />
     </header>
 
     <!-- search and agent filter -->
@@ -106,6 +107,7 @@
 
 <script setup>
 import { ref } from 'vue'
+import AppSwitcher from './AppSwitcher.vue'
 import Avatar from './Avatar.vue'
 import Icon from './Icon.vue'
 import Ticks from './Ticks.vue'
